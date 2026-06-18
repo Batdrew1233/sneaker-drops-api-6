@@ -1,4 +1,4 @@
-package com.pluralsight.gamelibrary.security;
+package com.pluralsight.sneakerdrops.security;
 
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.Jwts;
